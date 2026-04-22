@@ -1,0 +1,19 @@
+{
+  "tool": "agent-context-compiler",
+  "version": "0.1.0",
+  "generatedAt": "2026-04-22T05:38:38.281Z",
+  "profile": "codex",
+  "provider": "mock",
+  "model": "mock-context-writer",
+  "readinessScore": 78,
+  "outputs": [
+    "AGENTS.md",
+    "agent-brief.md",
+    "repo-map.md",
+    "commands.md",
+    "risk-notes.md",
+    "first-tasks.md",
+    "token-budget.json",
+    "manifest.json"
+  ]
+}

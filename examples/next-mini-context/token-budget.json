@@ -1,0 +1,26 @@
+{
+  "budget": 12000,
+  "estimatedScanTokens": 142,
+  "includedFiles": [
+    {
+      "path": "README.md",
+      "tokens": 18,
+      "reason": "project configuration or documentation"
+    },
+    {
+      "path": "package.json",
+      "tokens": 85,
+      "reason": "project configuration or documentation"
+    },
+    {
+      "path": "src/app/page.tsx",
+      "tokens": 20,
+      "reason": "application entrypoint"
+    },
+    {
+      "path": "tsconfig.json",
+      "tokens": 19,
+      "reason": "project configuration or documentation"
+    }
+  ]
+}

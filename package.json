@@ -1,0 +1,40 @@
+{
+  "name": "agent-context-compiler",
+  "version": "0.1.0",
+  "description": "AI-first CLI that compiles messy repositories into context packs for coding agents.",
+  "type": "module",
+  "bin": {
+    "acc": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/cli.ts",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "check": "npm run typecheck && npm run test && npm run build"
+  },
+  "keywords": [
+    "ai-agents",
+    "codex",
+    "context-engineering",
+    "llm",
+    "cli",
+    "agents-md"
+  ],
+  "author": "Egor Kletskov",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.14"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
